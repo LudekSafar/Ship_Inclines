@@ -4,3 +4,5 @@ analysis/data/
 __pycache__/
 *.pyc
 .DS_Store
+backend/.clasp.json
+backend/node_modules/
